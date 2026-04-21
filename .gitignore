@@ -1,0 +1,45 @@
+# Dataset images (too large for GitHub)
+archive*/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.pkl
+
+# Logs & outputs
+*.log
+logs/
+runs/
+outputs/
+
+# IDE
+.vscode/
+.idea/
